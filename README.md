@@ -44,6 +44,9 @@
 
 ## 📺 Talks
 
+- 2025 🇬🇧 Running efficient MCP servers in production @ [The AI Collective](https://lu.ma/genai-collective)
+- 2025 🇫🇷 [Déployer des MCP serveurs efficaces en production](https://youtu.be/NgYER7wZdzA) @ [CentraleSupélec IA meetup](https://lu.ma/CS-IA)
+- 2025 🇫🇷 [MCP serveurs performants en production : cinq pièges à éviter](https://youtu.be/aCZm1Y-huo4) @ [GenAI Paris](https://www.meetup.com/fr-FR/generative-ai-paris/)
 - 2025 🇫🇷 [Outiller ses agents IA grâce à MCP](https://www.youtube.com/watch?v=lfB6AX8Egek) @ [GenAI Rennes](https://www.meetup.com/fr-FR/generative-ai-rennes/)
 - 2023 🇬🇧 [Unboxing the Cost Limit for AWS project with Frederic Barthelet from Revant.io](https://www.youtube.com/watch?v=YV94RGhBfOM) @ [CDK Live](https://www.youtube.com/@CDK-Live)
 - 2022 🇬🇧 Going functionless – Stop writing unnecessary code @ [Serverless Architecture Conference 2022 Berlin](https://serverless-architecture.io/berlin/)
