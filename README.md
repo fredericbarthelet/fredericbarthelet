@@ -12,11 +12,24 @@
 
 ## 👨‍👩‍👧‍👦 Community
 
+- Co-host of [MCP Connect Paris](https://luma.com/v5bg999h), a meetup for developers working with the Model Context Protocol (MCP)
+- Co-host of the [Alpic Builder Series](https://luma.com/hv0s61qg), where we build MCP apps live
+- Creator of [Code with Fred](https://www.youtube.com/playlist?list=PL6fGN2ENUjZ91gcx8hjCmyGnmKFQ54Ww1), a video series on building apps for ChatGPT and Claude with Skybridge
+- Contributor to the [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk/commits?author=fredericbarthelet) and author of [SEP-1303](https://modelcontextprotocol.io/seps/1303-input-validation-errors-as-tool-execution-errors), which lets models see tool input errors and retry with corrected arguments
 - [ServerlessDays Paris 🦄🗼🇫🇷](https://paris.serverlessdays.io/) organizer
-- [AWS Community Builder](https://aws.amazon.com/fr/developer/community/community-builders/) member
+- Five years as an [AWS Community Builder](https://aws.amazon.com/fr/developer/community/community-builders/)
 
 ## 🚀 Projects
 
+I co-founded [Alpic](https://alpic.ai/about), where I’m CTO. We build tools for deploying and monitoring MCP servers.
+
+- [alpic-ai/skybridge](https://github.com/alpic-ai/skybridge) — a React and TypeScript framework for building MCP apps that run in ChatGPT and Claude, with a [starter template](https://github.com/alpic-ai/apps-sdk-template)
+- [alpic-ai/webmcp-proxy](https://github.com/alpic-ai/webmcp-proxy) exposes an existing MCP server’s tools to browser agents. The [WebMCP skill](https://github.com/alpic-ai/webmcp) helps developers add tools directly to a website.
+- [alpic-ai/mcp-eval](https://github.com/alpic-ai/mcp-eval) — a CLI for testing which tools a model calls for a given prompt
+- [alpic-ai/grizzly](https://github.com/alpic-ai/grizzly) — a fork of MCP Inspector with a chat playground and tests for tools a model might confuse
+- [Parallel](https://alpic.ai/blog/software-factory-lessons) — Alpic’s internal system for running coding agents in isolated development environments
+- [alpic-ai/alpix](https://github.com/alpic-ai/alpix) — a shared pixel canvas where people and AI agents draw together through MCP and WebMCP
+- [fredericbarthelet/generative-ui-alpic](https://github.com/fredericbarthelet/generative-ui-alpic) — a Skybridge demo that renders model-generated layouts using React components from Alpic’s design system
 - [fredericbarthelet/middy-mcp](https://github.com/fredericbarthelet/middy-mcp): A Middy middleware for Model Context Protocol (MCP) server integration with AWS Lambda functions
 - [revant-io/cdk-cost-limit](https://github.com/revant-io/cdk-cost-limit): A Collection of CDK Constructs to Deploy Cost-Aware Self-Limiting Resources
 - [fredericbarthelet/typebridge](https://github.com/fredericbarthelet/typebridge): Typescript toolbox for AWS EventBridge
@@ -28,6 +41,11 @@
 [![Medium](https://img.shields.io/badge/medium-@fbarthelet-black?style=social&logo=medium)](https://medium.com/@fbarthelet)
 [![dev.to](https://img.shields.io/badge/dev.to-@fredericbarthelet-black?style=social&logo=dev.to)](https://dev.to/fredericbarthelet)
 
+- 2026 🇬🇧 [How Watches resume coding tasks in Parallel](https://www.linkedin.com/posts/frederic-barthelet_some-work-cant-start-yet-it-has-to-wait-activity-7520764691485278209-8wfI) (LinkedIn)
+- 2026 🇬🇧 [How the Personal Agent Protocol connects agents with businesses](https://www.linkedin.com/posts/frederic-barthelet_weve-shipped-poppy-support-on-alpic-doing-activity-7518577975131549696-4BQS) (LinkedIn)
+- 2026 🇬🇧 [Exposing existing MCP tools to browser agents with WebMCP](https://www.linkedin.com/posts/frederic-barthelet_two-weeks-ago-google-released-an-early-preview-activity-7432466472280416256-NkXV) (LinkedIn)
+- 2025 🇬🇧 [MCP Apps: how it works and how it compares to ChatGPT Apps](https://alpic.ai/blog/mcp-apps-how-it-works-and-how-it-compares-to-chatgpt-apps)
+- 2025 🇬🇧 [Better MCP tools/call Error Responses: Help Your AI Recover Gracefully](https://dev.to/alpic/better-mcp-toolscall-error-responses-help-your-ai-recover-gracefully-15c7)
 - 2022 🇬🇧 [9 Surprises using AWS EventBridge Scheduler](https://dev.to/kumo/9-surprises-using-aws-eventbridge-scheduler-13b6)
 - 2022 🇫🇷 [Quels sont les réels atouts du Serverless ?](https://www.itpro.fr/quels-sont-les-reels-atouts-du-serverless/)
 - 2022 🇬🇧 [Serverless Framework ️❤️ AWS CDK](https://dev.to/kumo/serverless-framework-aws-cdk-1dnf)
