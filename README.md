@@ -44,6 +44,41 @@
 
 ## 📺 Talks
 
+- 2026 [Hold My Beer: Cursed Experiments in the MCP App Ecosystem](https://slides.alpic.ai/mcp-app-cursed-experiment/) @ [DevFest Lyon](https://devfest.gdglyon.com/schedule)
+- 2026 🇬🇧 [Browser Use Is the Default. Your UI Is Not Your Agent API.](https://agentengineering.world/gallery/london-2026-browser-use-is-the-default-your-ui-is-not-your-agent-api/) @ [Agent Engineering London](https://agentengineering.world/london-2026/)
+- 2026 🇬🇧 [Cursed Apps: Building (and Breaking) the ChatGPT × Claude Ecosystem](https://youtu.be/Wtn50eKw4y0) @ [AI Summit Barcelona](https://aisummitbarcelona.com/schedule)
+- 2026 🇬🇧 [Three Doors to One Tool: MCP vs WebMCP vs CLI](https://youtu.be/-w6RDNBAI0E?t=1623) with Dominic Farolino @ [AGNTCon + MCPCon Europe](https://events.linuxfoundation.org/agntcon-mcpcon-europe/)
+- 2026 🇬🇧 MCP goes stateless (talk and panel Q&A) @ [MCP Release Party, Amsterdam](https://luma.com/xpbgu0t7)
+- 2026 🇬🇧 [Skybridge 1.0 Release Overview](https://youtu.be/AE9B_WFGes0) @ The Context
+- 2026 🇬🇧 [Building StarMapper MCP App with Skybridge](https://youtu.be/KFOx4r6uRjA) with Florian Bruniaux @ [Alpic Builder Series](https://luma.com/alpic-q7aq)
+- 2026 🇬🇧 [Building ChatGPT and MCP Apps with All the Comfort of Modern TypeScript DevX](https://gitnation.com/contents/building-chatgpt-and-mcp-apps-with-all-the-comfort-of-modern-typescript-devx) @ [JSNation / Web Engineering Summit](https://jsnation.com/2026/schedule)
+- 2026 Building ChatGPT and MCP Apps with All the Comfort of Modern TypeScript DevX @ [TechReady, Nantes](https://2026.techready.live/talks/talk-chatgpt-mcp-apps/)
+- 2026 [Hold My Beer: Cursed Experiments in the MCP App Ecosystem](https://www.figma.com/deck/NXJ5eDHkWjT6RE5hzSqE6J) @ [MCP Connect Paris at 42](https://luma.com/v5bg999h)
+- 2026 🇬🇧 [Build ChatGPT Apps with Skybridge](https://gitnation.com/contents/build-chatgpt-apps-with-skybridge) (workshop) @ [React Summit](https://reactsummit.com/2026/)
+- 2026 🇬🇧 [Build a ChatGPT & MCP App](https://youtu.be/vUjDEn_Y9AU) @ [Alpic Builder Series](https://luma.com/hv0s61qg)
+- 2026 Kill the PR? How AI is Rewriting the SDLC (panel with Olivier Bonnet and Stanislas Polu) @ [AI Circle Paris](https://luma.com/opv3owre)
+- 2026 🇫🇷 [Skybridge : construire la nouvelle génération d'apps ChatGPT et Claude](https://youtu.be/z5Ke0AVpi7Y) @ [Dev With AI Paris](https://devw.ai/meetups/3/meetup-10-datadome-paris-21-avril-2026)
+- 2026 🇬🇧 [Why MCP and ChatGPT Apps Use Double Iframes](https://youtu.be/c-2eEv2ou7Y) @ [AI Engineer Europe](https://ai.engineer/europe/2026)
+- 2026 🇬🇧 Building an AI-native Experience with MCP & ChatGPT Apps (workshop with Erica Beavers) @ [MCP Dev Summit North America](https://mcpdevsummitna26.sched.com/event/2ILdI)
+- 2026 🇬🇧 [Build a Travel Booking ChatGPT & MCP App in 60 Minutes](https://youtu.be/dsV0IOUoylA) with Charles Sonigo @ [Alpic Builder Series](https://luma.com/mkp2clk3)
+- 2026 🇬🇧 [Building an AI-Native Experience with MCP & ChatGPT Apps](https://youtu.be/qwHFa-PxQDk) @ [Alpic Builder Series](https://luma.com/3uko23pb)
+- 2026 🇬🇧 [Designing MCP Apps with Skybridge](https://youtu.be/BwhoHmnnnNY) @ [MCP Connect Berlin](https://luma.com/olsyxsvn)
+- 2026 🇬🇧 [Building MCP Apps with Skybridge](https://youtu.be/x3ulCHUSAWU) @ [AI Demo Days #12](https://luma.com/8h0pmpvl)
+- 2026 🇫🇷 Skybridge : le React Native des AI apps @ [React Native Paris #9 chez Doctolib](https://www.meetup.com/react-native-paris-meetup/events/312910949/)
+- 2026 MCP apps and agent discoverability (AI Agents & Skills track) @ [AMLD Intelligence Summit, Lausanne](https://2026.appliedmldays.org/media-93-conference)
+- 2026 🇬🇧 [Building ChatGPT and MCP Apps with All the Comfort of Modern TypeScript DevX](https://youtu.be/sKk-d-mxDek) @ [MCP Connect Day, Paris](https://luma.com/bj6kgvxh)
+- 2026 🇬🇧 [ChatGPT apps & MCP apps with Skybridge](https://youtu.be/GCjtGLvNvZo) @ [Nick Taylor's Streams](https://www.nickyt.co/videos/chatgpt-apps-and-mcp-apps-with-skybridge-frederic-barthelet/)
+- 2026 🇫🇷 [Construire la première plateforme cloud MCP-native](https://youtu.be/723ppjH71kI) @ [CTO Voices](https://luma.com/qea32j09)
+- 2025 🇬🇧 [Building UI-Driven ChatGPT Apps with SkyBridge](https://youtu.be/gNBzQstLM5U) @ Agentic AI Foundation
+- 2025 🇬🇧 [Building agentic experience in ChatGPT Apps: MCP meets UI](https://youtu.be/GISJGn3Mq08?t=2805) @ [MCP Connect London](https://luma.com/iu3qcxai)
+- 2025 Designing ChatGPT apps for conversation and UI @ [MCP Connect Paris at leboncoin](https://luma.com/e55ta1we)
+- 2025 🇬🇧 [Building agentic experience in ChatGPT Apps: MCP meets UI](https://youtu.be/ollnG5MSCCI) @ [MCP Connect San Francisco at Stytch](https://luma.com/f1k2a1lg)
+- 2025 🇬🇧 [Running efficient MCP servers in production](https://youtu.be/GqQ_7SjVkVA) @ [MCP Connect Paris with Alan and Mistral](https://luma.com/xmbyg5vn)
+- 2025 🇬🇧 [The One MCP Design Decision That Doubled Our Agent Success Rate](https://youtu.be/N9S7NlvR_Sg) @ [MCP Dev Summit London](https://meet.modelcontextprotocol.io/2025/10/mcp-dev-summit-europe-OzDSTCLqr1ct)
+- 2025 🇫🇷 [Front agentique : le HTML5 des LLMs ?](https://www.ifttd.io/episodes/front-agentique) @ If This Then Dev #329
+- 2025 🇬🇧 Opening remarks with Erica Beavers @ [MCP Connect San Francisco at Datadog](https://luma.com/2kky2t6v)
+- 2025 🇬🇧 Beyond Human Interfaces: Building the Agent-Ready Internet with MCP @ [Daytona AI Builders, San Francisco](https://luma.com/osqspvsm)
+- 2025 🇬🇧 [Running Efficient MCP Servers in Production: Metrics, Patterns & Pitfalls](https://youtu.be/eOMq4suzl3U) @ MCP Developers Summit
 - 2025 🇬🇧 Running efficient MCP servers in production @ [The AI Collective](https://lu.ma/genai-collective)
 - 2025 🇫🇷 [Déployer des MCP serveurs efficaces en production](https://youtu.be/NgYER7wZdzA) @ [CentraleSupélec IA meetup](https://lu.ma/CS-IA)
 - 2025 🇫🇷 [MCP serveurs performants en production : cinq pièges à éviter](https://youtu.be/aCZm1Y-huo4) @ [GenAI Paris](https://www.meetup.com/fr-FR/generative-ai-paris/)
